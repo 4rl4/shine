@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rest Area</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="overlay">
+
+    <div class="main-card">
+
+      <h1>🌿 Rest Area</h1>
+
+      <p id="quote">
+        Welcome, traveler.
+      </p>
+
+      <div class="buttons">
+        <button onclick="heal()">Recover HP</button>
+        <button onclick="randomQuote()">Random Quote</button>
+        <button onclick="dailyBuff()">Daily Buff</button>
+      </div>
+
+      <audio id="bgMusic" autoplay loop>
+        <source src="assets/yume to hazakura .mp3" type="audio/mpeg">
+        </audio>
+
+      <div class="status-bars">
+
+        <p>HP</p>
+        <div class="bar">
+          <div id="hp-fill" class="fill"></div>
+        </div>
+
+        <p>Energy</p>
+        <div class="bar">
+          <div id="energy-fill" class="fill"></div>
+        </div>
+
+        <p>Mood</p>
+        <div class="bar">
+          <div id="mood-fill" class="fill"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="mascot-container">
+    <img
+      id="mascot"
+      src="assets/chibi.png"
+      alt="Mascot"
+      onclick="talk()"
+    >
+  </div>
+
+  <div id="bubble" class="bubble">
+
+  <img
+    id="bubble-mascot"
+    src="assets/chibi.png"
+    alt="Mascot"
+  >
+
+  <p id="bubble-text">
+    Hello!
+  </p>
+
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
